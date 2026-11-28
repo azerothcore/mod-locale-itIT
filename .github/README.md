@@ -26,7 +26,7 @@ game texts in Italian. It ships the Italian translations of the world database:
 ## How to Contribute?
 
 If you want to help this module grow, before opening any PR, I recommend that you follow the [Translation Rules](https://mega.nz/file/chF21aoB#C46edG3vYMg2z3O9axbSWbQSSjRJ7jUwscL-P7dyrpA).\
-I also created a [Glossary](https://mega.nz/file/EgEhAAiD#lcWrFFx2e9jbrCPFjGbdSCs-Xfr1_L64ih2N7U5mE9Q) that contains the vast majority of the localized terms used for this module and the client created by Horrid Gremlin.
+I also created a [Glossary](https://mega.nz/file/JtUCVBiZ#3SIQB0nxfq5KQ-b4ZgG0YQPErBZewAaHEGM4j1UvBec) (Updated: 28/11/26) that contains the vast majority of the localized terms used for this module and the client created by Horrid Gremlin.
 
 ## About VerifiedBuild
 This module uses VerifiedBuild columns but, unlike the AzerothCore standard, the values are set to 0 or 1. \
