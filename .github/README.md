@@ -34,13 +34,13 @@ This choice was made because, even if some translations come from official sourc
 When a row has VerifiedBuild set to 1, it means that the entire translation comes from an official source. \
 In some cases, there are rows that come from an official source but have VerifiedBuild set to 0. This usually happens when an official localization has been edited by the translator to match the English AC version.
 
-## Current State (79%)
+## Current State (80%)
 | Table                          | Origin  |Translated| Missing  |    % |
 |--------------------------------|--------:|---------:|---------:|-----:|
 | broadcast_text                 |  72.948 |   72.328 |      620 |  99% |
-| creature_template (Name)       |  29.942 |   26.951 |    2.991 |  90% |
-| creature_template (Title)      |   5.852 |    5.559 |      293 |  94% |
-| creature_text                  |  18.853 |   17.888 |      965 |  94% |
+| creature_template (Name)       |  27.371 |   26.948 |      423 |  98% |
+| creature_template (Title)      |   5.604 |    5.559 |       45 |  99% |
+| creature_text                  |  18.847 |   17.882 |      965 |  94% |
 | gameobject_template            |  20.658 |    9.013 |   11.645 |  43% |
 | gossip_menu_option             |   4.686 |    4.007 |      679 |  85% |
 | item_set_names                 |   2.481 |    2.267 |      214 |  91% |
