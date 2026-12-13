@@ -41,25 +41,25 @@ In some cases, there are rows that come from an official source but have Verifie
 | creature_template (Name)       |  27.371 |   26.987 |      384 |  98% |
 | creature_template (Title)      |   5.604 |    5.559 |       45 |  99% |
 | creature_text                  |  18.847 |   17.882 |      965 |  94% |
-| gameobject_template            |  20.658 |    9.131 |   11.527 |  44% |
+| gameobject_template            |  20.658 |    9.135 |   11.523 |  44% |
 | gossip_menu_option             |   4.686 |    4.007 |      679 |  85% |
 | item_set_names                 |   2.481 |    2.267 |      214 |  91% |
-| item_template                  |  46.096 |   36.456 |    9.640 |  79% |
+| item_template                  |  46.096 |   36.459 |    9.637 |  79% |
 | npc_text                       |   8.339 |    7.734 |      605 |  92% |
 | page_text                      |   1.951 |      609 |    1.342 |  31% |
 | points_of_interest             |     463 |      457 |        6 |  98% |
 | quest_greeting                 |     199 |        8 |      191 |   4% |
-| quest_template (Title)         |   9.456 |    7.482 |    1.974 |  79% |
-| quest_template (Details)       |   7.989 |    6.349 |    1.640 |  79% |
-| quest_template (Objectives)    |   7.980 |    6.394 |    1.586 |  80% |
-| quest_template (EndText)       |     485 |      386 |       99 |  79% |
-| quest_template (CompletedText) |   6.140 |    4.948 |    1.192 |  80% |
-| quest_template (ObjectiveText1)|     934 |      784 |      150 |  83% |
-| quest_template (ObjectiveText2)|     265 |      227 |       38 |  85% |
-| quest_template (ObjectiveText3)|     164 |      134 |       30 |  81% |
+| quest_template (Title)         |   9.456 |    7.862 |    1.594 |  83% |
+| quest_template (Details)       |   7.989 |    6.682 |    1.307 |  83% |
+| quest_template (Objectives)    |   7.980 |    6.727 |    1.253 |  84% |
+| quest_template (EndText)       |     485 |      405 |       80 |  83% |
+| quest_template (CompletedText) |   6.140 |    5.226 |      914 |  85% |
+| quest_template (ObjectiveText1)|     934 |      794 |      140 |  85% |
+| quest_template (ObjectiveText2)|     265 |      230 |       35 |  86% |
+| quest_template (ObjectiveText3)|     164 |      136 |       28 |  82% |
 | quest_template (ObjectiveText4)|      67 |       50 |       17 |  74% |
-| quest_offer_reward             |   8.652 |    4.614 |    4.038 |  53% |
-| quest_request_items            |   6.243 |    2.810 |    3.433 |  45% |
+| quest_offer_reward             |   8.652 |    4.994 |    3.658 |  57% |
+| quest_request_items            |   6.243 |    3.112 |    3.131 |  49% |
 | trainer                        |     125 |      125 |        0 | 100% |
 | acore_string                   |   1.364 |      284 |    1.080 |  20% |
 
