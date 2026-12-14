@@ -48,7 +48,7 @@ In some cases, there are rows that come from an official source but have Verifie
 | npc_text                       |   8.339 |    7.734 |      605 |  92% |
 | page_text                      |   1.951 |      609 |    1.342 |  31% |
 | points_of_interest             |     463 |      457 |        6 |  98% |
-| quest_greeting                 |     199 |        8 |      191 |   4% |
+| quest_greeting                 |     199 |       199|        0 | 100% |
 | quest_template (Title)         |   9.456 |    7.865 |    1.591 |  83% |
 | quest_template (Details)       |   7.989 |    6.686 |    1.303 |  83% |
 | quest_template (Objectives)    |   7.980 |    6.747 |    1.233 |  84% |
