@@ -1,0 +1,28 @@
+name: import-pending
+on:
+  push:
+    branches:
+      - master
+
+jobs:
+  import-pending:
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    if: github.repository == 'azerothcore/mod-locale-itIT'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Import and commit pending sql
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git pull --rebase origin "${{ github.ref_name }}"
+          bash .github/scripts/import-pending-sql.sh
+          git add -A .
+          git commit -m "chore(DB): import pending files" -m "Referenced commit(s): ${GITHUB_SHA}" || true
+
+      - name: Push changes
+        run: git push origin "HEAD:${{ github.ref_name }}"
