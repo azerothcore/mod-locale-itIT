@@ -34,7 +34,7 @@ This choice was made because, even if some translations come from official sourc
 When a row has VerifiedBuild set to 1, it means that the entire translation comes from an official source. \
 In some cases, there are rows that come from an official source but have VerifiedBuild set to 0. This usually happens when an official localization has been edited by the translator to match the English AC version.
 
-## Current State (85%)
+## Current State (86%)
 | Table                          | Origin  |Translated| Missing  |    % |
 |--------------------------------|--------:|---------:|---------:|-----:|
 | broadcast_text                 |  72.948 |   72.328 |      620 |  99% |
@@ -49,17 +49,17 @@ In some cases, there are rows that come from an official source but have Verifie
 | page_text                      |   1.951 |      609 |    1.342 |  31% |
 | points_of_interest             |     463 |      457 |        6 |  98% |
 | quest_greeting                 |     199 |       199|        0 | 100% |
-| quest_template (Title)         |   9.456 |    7.865 |    1.591 |  83% |
-| quest_template (Details)       |   7.989 |    6.686 |    1.303 |  83% |
-| quest_template (Objectives)    |   7.980 |    6.747 |    1.233 |  84% |
-| quest_template (EndText)       |     485 |      408 |       77 |  84% |
-| quest_template (CompletedText) |   6.140 |    5.235 |      905 |  85% |
-| quest_template (ObjectiveText1)|     934 |      806 |      128 |  86% |
-| quest_template (ObjectiveText2)|     265 |      238 |       27 |  89% |
+| quest_template (Title)         |   9.456 |    8.415 |    1.041 |  88% |
+| quest_template (Details)       |   7.989 |    7.321 |      668 |  91% |
+| quest_template (Objectives)    |   7.980 |    7.241 |      739 |  90% |
+| quest_template (EndText)       |     485 |      444 |       41 |  91% |
+| quest_template (CompletedText) |   6.140 |    5.522 |      618 |  89% |
+| quest_template (ObjectiveText1)|     934 |      816 |      118 |  87% |
+| quest_template (ObjectiveText2)|     265 |      239 |       26 |  90% |
 | quest_template (ObjectiveText3)|     164 |      144 |       20 |  87% |
 | quest_template (ObjectiveText4)|      67 |       58 |        9 |  86% |
-| quest_offer_reward             |   8.652 |    5.804 |    2.848 |  67% |
-| quest_request_items            |   6.243 |    3.766 |    2.477 |  60% |
+| quest_offer_reward             |   8.652 |    6.364 |    2.288 |  73% |
+| quest_request_items            |   6.243 |    4.086 |    2.157 |  65% |
 | trainer                        |     125 |      125 |        0 | 100% |
 | acore_string                   |   1.364 |      284 |    1.080 |  20% |
 
