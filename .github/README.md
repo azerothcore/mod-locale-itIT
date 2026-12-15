@@ -37,7 +37,7 @@ In some cases, there are rows that come from an official source but have Verifie
 ## Current State (86%)
 | Table                          | Origin  |Translated| Missing  |    % |
 |--------------------------------|--------:|---------:|---------:|-----:|
-| broadcast_text                 |  72.948 |   72.328 |      620 |  99% |
+| broadcast_text                 |  72.948 |   72.358 |      590 |  99% |
 | creature_template (Name)       |  27.371 |   26.987 |      384 |  98% |
 | creature_template (Title)      |   5.604 |    5.559 |       45 |  99% |
 | creature_text                  |  18.847 |   17.882 |      965 |  94% |
